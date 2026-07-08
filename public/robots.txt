@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://shopnova-kr1l.vercel.app/sitemap.xml
