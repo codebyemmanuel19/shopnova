@@ -3,7 +3,6 @@ import "./Projects.css";
 
 import ShopNova1 from "../assets/ShopNova-1.jpeg";
 import ShopNova2 from "../assets/ShopNova-2.jpeg";
-import ShopNova3 from "../assets/ShopNova-3.jpeg";
 import ShopNova4 from "../assets/ShopNova-4.jpeg";
 import ShopNova5 from "../assets/ShopNova-5.jpeg";
 import ShopNova6 from "../assets/ShopNova-6.jpeg";
@@ -12,7 +11,6 @@ import ShopNova7 from "../assets/ShopNova-7.jpeg";
 const products = [
   { img: ShopNova1, name: "Wireless Headphones", price: 59.99, rating: 4, reviews: 120 },
   { img: ShopNova2, name: "Smart Watch Series 8", price: 129.99, rating: 4, reviews: 85 },
-  { img: ShopNova3, name: "DSLR Camera", price: 499.99, rating: 5, reviews: 60 },
   { img: ShopNova4, name: "Men's Sneakers", price: 69.99, rating: 4, reviews: 110 },
   { img: ShopNova5, name: "Leather Backpack", price: 89.99, rating: 4, reviews: 75 },
   { img: ShopNova6, name: "Perfume Set", price: 34.99, rating: 4, reviews: 40 },
