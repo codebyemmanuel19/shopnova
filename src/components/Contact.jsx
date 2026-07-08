@@ -8,7 +8,7 @@ function Contact() {
 
   return (
 
-    <section className="contact">
+    <section id="contact" className="contact">
 
       <h1>Get In Touch</h1>
 

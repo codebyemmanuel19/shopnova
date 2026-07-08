@@ -1,23 +1,29 @@
 import { motion } from "framer-motion";
 import "./Projects.css";
 
-
 import ShopNova2 from "../assets/ShopNova-2.jpeg";
 import ShopNova4 from "../assets/ShopNova-4.jpeg";
 import ShopNova5 from "../assets/ShopNova-5.jpeg";
+import ShopNova8 from "../assets/ShopNova-8.jpeg";
+import ShopNova9 from "../assets/ShopNova-9.jpeg";
+import ShopNova10 from "../assets/ShopNova-10.jpeg";
+import ShopNova11 from "../assets/ShopNova-11.jpeg";
 
 
 const products = [
 
   { img: ShopNova2, name: "Smart Watch Series 8", price: 129.99, rating: 4, reviews: 85 },
-  { img: ShopNova4, name: "Men's Sneakers", price: 69.99, rating: 4, reviews: 110 },
-  { img: ShopNova5, name: "Leather Backpack", price: 89.99, rating: 4, reviews: 75 },
- 
+  { img: ShopNova4, name: "Sony Alpha Camera", price: 899.99, rating: 4.8, reviews: 110 },
+  { img: ShopNova5, name: "Wireless Headphones", price: 129.99, rating: 4.8, reviews: 245 },
+  { img: ShopNova8, name: "Sport Fashion Sneakers", price: 79.99, rating: 4.7, reviews: 184 },
+  { img: ShopNova9, name: "Air Max Running Shoes", price: 119.99, rating: 4.9, reviews: 287 },
+  { img: ShopNova10, name: "Premium Crossbody Bag", price: 79.99, rating: 4.8, reviews: 175 },
+  { img: ShopNova11, name: "Luxury Crossbody Bag", price: 94.99, rating: 4.9, reviews: 231 },
 ];
 
 function Projects() {
   return (
-    <section className="project">
+    <section id="shop" className="project">
       <h1>PROJECT LISTING (SHOP)</h1>
 
       <div className="project-toolbar">

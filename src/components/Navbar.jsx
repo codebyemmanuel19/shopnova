@@ -1,32 +1,50 @@
 import "./Navbar.css";
-import { FaHeart, FaShoppingCart, FaSearch } from "react-icons/fa";
+import { FaHeart, FaShoppingCart } from "react-icons/fa";
 import { BsBag } from "react-icons/bs";
+import { Link } from "react-scroll";
 
-function Navbar(){
-    return(
-        <header>
+function Navbar() {
+  return (
+    <header>
+      <div className="logo">
+        <BsBag />
+        <h1>ShopWave</h1>
+      </div>
 
-            <div className="logo">
-                <BsBag />
-                <h1>ShopWave</h1>
-            </div>
+      <nav>
+        <Link to="home" smooth={true} duration={500}>
+          Home
+        </Link>
 
-            <nav>
-                <a href="#">Home</a>
-                <a href="#">Shop</a>
-                <a href="#">About</a>
-                <a href="#">Contact</a>
-            </nav>
+        <Link to="shop" smooth={true} duration={500}>
+          Shop
+        </Link>
 
-            <div className="nav-right">
-                <input
-                type="text"
-                placeholder="Search for products..."/>
+        <Link to="about" smooth={true} duration={500}>
+          About
+        </Link>
 
-                <button><FaHeart /></button>
-                <button><FaShoppingCart /></button>
-            </div>
-        </header>
-    )
+        <Link to="contact" smooth={true} duration={500}>
+          Contact
+        </Link>
+      </nav>
+
+      <div className="nav-right">
+        <input
+          type="text"
+          placeholder="Search for products..."
+        />
+
+        <button>
+          <FaHeart />
+        </button>
+
+        <button>
+          <FaShoppingCart />
+        </button>
+      </div>
+    </header>
+  );
 }
-export default Navbar
+
+export default Navbar;

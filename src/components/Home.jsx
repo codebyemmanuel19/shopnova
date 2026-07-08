@@ -7,7 +7,7 @@ function Home() {
 
   return (
 
-    <section className="home">
+    <section id="home" className="home">
       <div className="hero">
         <div className="hero-text">
 
