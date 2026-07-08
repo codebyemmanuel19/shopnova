@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.home{
+    width: 100%;
+    background: #fff;
+}
+
+.hero{
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.hero-text{
+    max-width: 550px;
+}
+
+.badge{
+    display: inline-block;
+    padding: 6px 12px;
+    background: #f3e8ff;
+    color: #885CF6;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1{
+    font-size: 3.5rem;
+    color: #111827;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 1.1rem;
+    color: #6B7280;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+}
+
+.shop-btn{
+    padding: 14px 28px;
+    border: none;
+    background: #8B5CF6;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 3s;
+}
+
+.category-btn{
+    padding: 14px 28px;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #111827;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 3s;
+}
+
+.category-btn:hover{
+    background: #f5f5f5;
+}
+
+.features{
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+    display: grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap: 20px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.feature{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-icon{
+    font-size: 2rem;
+    color: #8B5CF6;
+}
+
+.feature h4{
+    font-size: 1rem;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.feature p{
+    font-size: .9rem;
+    color: #6B7280;
+}
+
+@media(max-width:992px){
+    .hero-text h1{
+        font-size: 2.8rem;
+    }
+
+    .features{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+    .hero{
+        padding: 60px 20px;
+    }
+
+    .hero-text{
+        max-width: 100%;
+    }
+
+    .hero-text h1{
+        font-size: 2.3rem;
+    }
+
+    .hero-text p{
+        font-size: 1rem;
+    }
+
+    .hero-buttons{
+        flex-direction: column;
+    }
+
+    .shop-btn,
+    .category-btn{
+        width: 100%;
+    }
+
+    .features{
+        grid-template-columns: 1fr;
+
+    }
+
+}
