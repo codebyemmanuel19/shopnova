@@ -7,6 +7,7 @@ import ShopNova3 from "../assets/ShopNova-3.jpeg";
 import ShopNova4 from "../assets/ShopNova-4.jpeg";
 import ShopNova5 from "../assets/ShopNova-5.jpeg";
 import ShopNova6 from "../assets/ShopNova-6.jpeg";
+import ShopNova7 from "../assets/ShopNova-7.jpeg";
 
 const products = [
   { img: ShopNova1, name: "Wireless Headphones", price: 59.99, rating: 4, reviews: 120 },
